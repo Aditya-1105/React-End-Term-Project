@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #6d0000;
+  /* Crimson red (keeping variable name to preserve app styles) */
+  --color-amber: #C67C2A;
+  --color-offwhite: #FAF7F2;
+  --font-display: "Playfair Display", serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-offwhite);
+    color: var(--color-forest);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    color: var(--color-forest);
+  }
+}
